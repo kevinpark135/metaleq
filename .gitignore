@@ -1,0 +1,15 @@
+# Local Python environment and generated caches.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Keep directory placeholders, but exclude raw audio and generated results.
+/data/reference/*
+!/data/reference/.gitkeep
+/data/input/*
+!/data/input/.gitkeep
+/data/output/*
+!/data/output/.gitkeep
